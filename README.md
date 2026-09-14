@@ -90,7 +90,4 @@ di qualcuno.
 
 ---
 
-## 📫 Dove trovarmi
-
-
 <sub>🇮🇹 Italia · Developer, UX/UI, AI e advertising · Automatizzo tutto ciò che si può automatizzare.</sub>
