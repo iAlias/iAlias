@@ -48,18 +48,6 @@ di qualcuno.
 
 ---
 
-## 📌 Qualche progetto
-
-| Progetto | Cosa fa |
-| --- | --- |
-| [**SearchLeadGoogle**](https://github.com/iAlias/SearchLeadGoogle) | Trova attività locali con siti deboli, li analizza e genera siti dimostrativi pronti da inviare |
-| [**OpenConsent**](https://github.com/iAlias/OpenConsent) | Consent Management Platform conforme al GDPR (Consent Mode v2) · [demo](https://ialias.github.io/OpenConsent/) |
-| [**AccessiScan**](https://github.com/iAlias/AccessiScan) | Scanner di accessibilità: WCAG 2.1 A/AA mappati alle clausole EN 301 549 |
-| [**AllerteItalia**](https://github.com/iAlias/AllerteItalia) | Dati Protezione Civile, INGV e prezzi carburanti dentro Home Assistant |
-| [**HomeAssistantTVGuide**](https://github.com/iAlias/HomeAssistantTVGuide) | Integrazione guida TV per Home Assistant |
-
----
-
 ## 🛠️ Competenze
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
