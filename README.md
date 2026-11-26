@@ -48,18 +48,6 @@ little better.
 
 ---
 
-## 📌 A few projects
-
-| Project | What it does |
-| --- | --- |
-| [**SearchLeadGoogle**](https://github.com/iAlias/SearchLeadGoogle) | Finds local businesses with weak websites, analyzes them, and generates ready-to-send demo sites |
-| [**OpenConsent**](https://github.com/iAlias/OpenConsent) | GDPR-compliant Consent Management Platform with Google Consent Mode v2 · [demo](https://ialias.github.io/OpenConsent/) |
-| [**AccessiScan**](https://github.com/iAlias/AccessiScan) | Accessibility scanner: WCAG 2.1 A/AA findings mapped to EN 301 549 clauses |
-| [**AllerteItalia**](https://github.com/iAlias/AllerteItalia) | Civil Protection, INGV, and fuel-price data inside Home Assistant |
-| [**HomeAssistantTVGuide**](https://github.com/iAlias/HomeAssistantTVGuide) | TV guide integration for Home Assistant |
-
----
-
 ## 🛠️ Skills
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
