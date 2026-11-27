@@ -6,6 +6,8 @@
 [![Focus](https://img.shields.io/badge/focus-Dev%20%C2%B7%20Ads%20%C2%B7%20AI-D97757?logo=anthropic&logoColor=white)](#)
 [![Laurea](https://img.shields.io/badge/laurea%20in%20informatica-2013-blue)](#)
 
+[![Offrimi un caffè](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/ialias)
+
 🇬🇧 [Read in English](README.md)
 
 Sviluppo **soluzioni digitali** dove l'empatia per l'utente incontra codice pulito e dati

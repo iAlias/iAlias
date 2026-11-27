@@ -6,6 +6,8 @@
 [![Focus](https://img.shields.io/badge/focus-Dev%20%C2%B7%20Ads%20%C2%B7%20AI-D97757?logo=anthropic&logoColor=white)](#)
 [![Since](https://img.shields.io/badge/computer%20science%20degree-2013-blue)](#)
 
+[![Buy me a coffee](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/ialias)
+
 🇮🇹 [Leggi in italiano](README.it.md)
 
 I build **digital solutions** where empathy for the user meets clean code and real data. I
